@@ -12,7 +12,7 @@ Shipped since then:
 - [learningmap.au](https://learningmap.au) — Australian curriculum map, live
 - [howareyoureally.au](https://howareyoureally.au) — anonymous mental health check-in. Public launch 10 Sep 2026 (R U OK? Day)
 
-1000+ commits. Most weekends, early mornings, late nights beyond the day job.
+1600+ commits. Most weekends, early mornings, late nights beyond the day job.
 
 SvelteKit / TypeScript, Astro, static HTML/JS, Python (FastAPI). Netlify and Fly.
 

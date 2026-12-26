@@ -2,7 +2,7 @@
 
 Product leader for a decade+. First git commit: **22 June 2026**—before that, half a dozen lines of code and never a repo of my own.
 
-I still don't write the code by hand. I own product judgment, architecture calls, evals, and what ships—and right now it feels like anything is possible.
+I use primarily use Opus and Astra to write my code. I own product judgment, architecture calls, evals, and what ships—and right now it feels like anything is possible.
 
 ### Shipped since June 2026
 - **[apelabs.au](https://apelabs.au)** — one-person studio: client sites plus free AI-visibility tools (score, snapshot review, `llms.txt`)
